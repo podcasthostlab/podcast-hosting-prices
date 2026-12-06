@@ -3,11 +3,11 @@ check_date,host,plan,monthly_billed_usd,annual_billed_per_month_usd,upload_limit
 2026-09-24,Acast,Essential,25,14.99,unlimited episodes,unlimited,no,https://www.acast.com/en/pricing
 2026-09-24,Acast,Pro,40,29.99,unlimited episodes,unlimited,no,https://www.acast.com/en/pricing
 2026-09-24,Acast,Video,50,39.99,unlimited episodes; 10000 video views/month,unlimited,yes,https://www.acast.com/en/pricing
-2026-09-24,Blubrry,Standard 1.5,7,,1.5 hrs/month,,yes,https://blubrry.com/services/plans-pricing/
-2026-09-24,Blubrry,Standard 3,15,12.92,3 hrs/month,,yes,https://blubrry.com/services/plans-pricing/
-2026-09-24,Blubrry,Advanced 6,25,21.67,6 hrs/month,,yes,https://blubrry.com/services/plans-pricing/
-2026-09-24,Blubrry,Advanced 12,50,45,12 hrs/month,,yes,https://blubrry.com/services/plans-pricing/
-2026-09-24,Blubrry,Advanced 25,90,80.83,25 hrs/month,,yes,https://blubrry.com/services/plans-pricing/
+2026-12-03,Blubrry,Standard 1.5,7,,1.5 hrs/month,,yes,https://blubrry.com/services/plans-pricing/
+2026-12-03,Blubrry,Standard 3,15,,3 hrs/month,,yes,https://blubrry.com/services/plans-pricing/
+2026-12-03,Blubrry,Advanced 6,25,,6 hrs/month,,yes,https://blubrry.com/services/plans-pricing/
+2026-12-03,Blubrry,Advanced 12,50,,12 hrs/month,,yes,https://blubrry.com/services/plans-pricing/
+2026-12-03,Blubrry,Advanced 25,90,,25 hrs/month,,yes,https://blubrry.com/services/plans-pricing/
 2026-09-24,Buzzsprout,Free,0,0,"2 hrs/month, episodes hosted 90 days",,no,https://www.buzzsprout.com/pricing
 2026-09-24,Buzzsprout,Audio,18,15,6 hrs/month (72 hrs/yr on annual),1,no,https://www.buzzsprout.com/pricing
 2026-09-24,Buzzsprout,Audio + Video,30,25,6 hrs/month (72 hrs/yr on annual),1,yes,https://www.buzzsprout.com/pricing
@@ -40,6 +40,6 @@ check_date,host,plan,monthly_billed_usd,annual_billed_per_month_usd,upload_limit
 2026-09-24,Spreaker,Broadcaster,20,,unlimited episodes,unlimited,,https://www.spreaker.com/plans
 2026-09-24,Spreaker,Anchorman,50,,unlimited episodes,unlimited,,https://www.spreaker.com/plans
 2026-09-24,Spreaker,Publisher,250,,unlimited episodes,unlimited,,https://www.spreaker.com/plans
-2026-09-24,Transistor,Starter,19,15.83,unlimited uploads; 20000 downloads/month,unlimited,,https://transistor.fm/pricing/
-2026-09-24,Transistor,Professional,49,40.83,unlimited uploads; 100000 downloads/month,unlimited,,https://transistor.fm/pricing/
-2026-09-24,Transistor,Business,99,82.50,unlimited uploads; 250000 downloads/month,unlimited,,https://transistor.fm/pricing/
+2026-12-03,Transistor,Starter,19,15.83,unlimited uploads; 40000 downloads/month; 200 GB video storage; 200 private subscribers,unlimited,yes,https://transistor.fm/pricing/
+2026-12-03,Transistor,Professional,49,40.83,500 GB video storage; 200000 downloads/month; 1500 private subscribers,unlimited,yes,https://transistor.fm/pricing/
+2026-12-03,Transistor,Business,99,82.50,1 TB video storage; 400000 downloads/month; 5000 private subscribers,unlimited,yes,https://transistor.fm/pricing/

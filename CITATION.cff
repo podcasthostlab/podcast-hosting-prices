@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this data, please cite it as below."
 type: dataset
 title: "Podcast hosting prices and price changes, 2023 to 2026"
-version: "2026.11"
-date-released: 2026-11-15
+version: "2026.12"
+date-released: 2026-12-03
 authors:
   - name: "Podcast Host Lab"
     email: hello@podcasthostlab.com
@@ -15,13 +15,10 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24250327
     description: "Concept DOI, always resolves to the newest version"
-  - type: doi
-    value: 10.5281/zenodo.24250328
-    description: "Version 2026.11"
 license: CC-BY-4.0
 abstract: >-
   Plans and list prices for 12 podcast hosting services plus Spotify for Creators,
-  read off each host's own pricing page, and 19 verified price and plan changes
+  read off each host's own pricing page, and 21 verified price and plan changes
   since January 2023, each linked to Internet Archive copies of the pricing page
   before and after the change.
 keywords:
